@@ -1,13 +1,11 @@
 {
-  "version": 9,
+  "version": 10,
   "vocab": [
     {
       "file": "vocab/vocab_001.json",
       "version": 1
     },
-    {
-      "file":"vocab/vocab_roots_001.json","version":1
-    },
+    
         {"file": "vocab/vocab_hot_001.json", "version": 1}
   ],
   "practice": [

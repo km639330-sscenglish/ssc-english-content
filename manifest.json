@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "vocab": [
     {
       "file": "vocab/vocab_001.json",
@@ -37,9 +37,9 @@
       "shiftNumber": 1,
       "questionCount": 3,
       "jsonFileName": "cgl_2026_sep15_s1.json",
-      "version": 7,
-"pdfFileName": "test_pdf2.pdf",
-"pdfUrl": "https://raw.githubusercontent.com/sscenglish-app/ssc-pdfs-test/main/test_pdf2.pdf"
+      "version": 8,
+"pdfFileName": "test_pdf3.pdf",
+"pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/test_pdf3.pdf"
     }
   ]
 }

@@ -36,5 +36,11 @@
       "category": "Cloze Test",
       "passageId": "cl1"
     }
-  ]
+  ],
+"vocab": [
+ {"type":"Synonyms","qtype":"Synonym","word":"Candid","meaning_hi":"स्पष्टवादी",
+  "options":[{"text":"Frank","meaning_hi":"साफ़ बोलने वाला"},{"text":"Shy","meaning_hi":"शर्मीला"},{"text":"Rude","meaning_hi":"असभ्य"},{"text":"Lazy","meaning_hi":"आलसी"}],"correct":"A"},
+ {"type":"Idioms","word":"Break the ice","meaning_hi":"बातचीत की शुरुआत करना"},
+ {"type":"OWS","word":"Omnivore","meaning_hi":"सर्वाहारी","meaning_en":"one who eats both plants and animals"}
+]
 }

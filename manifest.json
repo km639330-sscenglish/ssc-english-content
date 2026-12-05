@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "vocab": [
     {
       "file": "vocab/vocab_001.json",
@@ -39,7 +39,7 @@
       "shiftNumber": 1,
       "questionCount": 3,
       "jsonFileName": "cgl_2026_sep15_s1.json",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -1,0 +1,181 @@
+{
+ "questions": [
+  {
+   "no": 1,
+   "text": "Select the most appropriate synonym of the given word:\nHAPPY",
+   "optionA": "Sad",
+   "optionB": "Joyful",
+   "optionC": "Angry",
+   "optionD": "Tired",
+   "correct": "B",
+   "explanation": "'Happy' means feeling pleasure, so 'Joyful' is its synonym.",
+   "category": "Synonyms"
+  },
+  {
+   "no": 2,
+   "text": "TEST-A category UNKNOWN: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "Apple is a fruit.",
+   "category": "UNKNOWN"
+  },
+  {
+   "no": 3,
+   "text": "TEST-B category blank: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "Apple is a fruit.",
+   "category": ""
+  },
+  {
+   "no": 4,
+   "text": "TEST-C category unrecognised: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "Apple is a fruit.",
+   "category": "Banana Topic"
+  },
+  {
+   "no": 5,
+   "text": "TEST-D explanation empty: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "",
+   "category": "Synonyms"
+  },
+  {
+   "no": 6,
+   "text": "TEST-E explanation key missing: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "category": "Synonyms"
+  },
+  {
+   "no": 7,
+   "text": "TEST-F explanation only spaces: Which of these is a fruit?",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "   ",
+   "category": "Synonyms"
+  },
+  {
+   "no": 8,
+   "text": "According to the passage, when did the library open?",
+   "optionA": "Early on Monday",
+   "optionB": "Late on Friday",
+   "optionC": "At night",
+   "optionD": "Never",
+   "correct": "A",
+   "explanation": "The passage says the library opened early on Monday.",
+   "category": "Comprehension",
+   "passage": "TEST PASSAGE: The library opened early on Monday. Many students arrived before the doors were unlocked and waited patiently in a long queue.",
+   "passageId": "cl1"
+  },
+  {
+   "no": 9,
+   "text": "What did the students do before the doors were unlocked?",
+   "optionA": "Went home",
+   "optionB": "Waited in a queue",
+   "optionC": "Slept",
+   "optionD": "Played",
+   "correct": "B",
+   "explanation": "The passage says they waited patiently in a long queue.",
+   "category": "Comprehension",
+   "passageId": "cl1"
+  },
+  {
+   "no": 10,
+   "text": "TEST-G invalid correct value E (should be SKIPPED)",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "E",
+   "explanation": "Skipped.",
+   "category": "Synonyms"
+  },
+  {
+   "no": 11,
+   "text": "TEST-H option D missing (should be SKIPPED)",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "correct": "A",
+   "explanation": "Skipped.",
+   "category": "Synonyms"
+  },
+  {
+   "no": 12,
+   "text": "TEST-I extra unknown field (should work normally)",
+   "optionA": "Apple",
+   "optionB": "Chair",
+   "optionC": "Table",
+   "optionD": "Pencil",
+   "correct": "A",
+   "explanation": "Apple is a fruit.",
+   "category": "Spelling",
+   "foo": "bar",
+   "extraNumber": 7
+  }
+ ],
+ "vocab": [
+  {
+   "type": "Synonyms",
+   "qtype": "Synonym",
+   "word": "HAPPY",
+   "meaning_hi": "खुश",
+   "options": [
+    {
+     "text": "Sad",
+     "meaning_hi": "दुखी"
+    },
+    {
+     "text": "Joyful",
+     "meaning_hi": "आनंदित"
+    },
+    {
+     "text": "Angry",
+     "meaning_hi": "गुस्सा"
+    },
+    {
+     "text": "Tired",
+     "meaning_hi": "थका हुआ"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "type": "Idioms",
+   "word": "test idiom (valid)",
+   "meaning_hi": "टेस्ट मुहावरा"
+  },
+  {
+   "type": "Idioms",
+   "meaning_hi": "word field missing (should be SKIPPED)"
+  },
+  {
+   "type": "OWS",
+   "word": "Testword",
+   "meaning_hi": "टेस्ट शब्द",
+   "meaning_en": "a word used for testing"
+  }
+ ]
+}

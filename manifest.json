@@ -1,12 +1,14 @@
 {
-  "version": 14,
+  "version": 15,
   "vocab": [
     {
       "file": "vocab/vocab_001.json",
       "version": 1
     },
-    
-        {"file": "vocab/vocab_hot_001.json", "version": 1}
+    {
+      "file": "vocab/vocab_hot_001.json",
+      "version": 1
+    }
   ],
   "practice": [
     {
@@ -38,8 +40,18 @@
       "questionCount": 3,
       "jsonFileName": "cgl_2026_sep15_s1.json",
       "version": 8,
-"pdfFileName": "test_pdf3.pdf",
-"pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/test_pdf3.pdf"
+      "pdfFileName": "test_pdf3.pdf",
+      "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/test_pdf3.pdf"
+    },
+    {
+      "id": "cgl_2099_jan01_s1",
+      "examType": "CGL",
+      "year": 2099,
+      "dateString": "01 Jan 2099",
+      "shiftNumber": 1,
+      "questionCount": 12,
+      "jsonFileName": "cgl_2099_jan01_s1.json",
+      "version": 1
     }
   ]
 }

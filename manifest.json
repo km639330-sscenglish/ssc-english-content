@@ -1,19 +1,29 @@
 {
-  "version": 17,
+  "version": 18,
   "vocab": [],
   "practice": [],
   "shifts": [
-  {
-    "id": "steno_2025_aug06_s1",
-    "examType": "STENO",
-    "year": 2025,
-    "dateString": "06 Aug 2025",
-    "shiftNumber": 1,
-    "questionCount": 100,
-    "jsonFileName": "steno_2025_aug06_s1.json",
-    "version": 2,
-    "pdfFileName": "steno_2025_aug06_s1.pdf",
-    "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/steno_2025_aug06_s1.pdf"
-  }
-]
+    {
+      "id": "steno_2025_aug06_s1",
+      "examType": "STENO",
+      "year": 2025,
+      "dateString": "06 Aug 2025",
+      "shiftNumber": 1,
+      "questionCount": 100,
+      "jsonFileName": "steno_2025_aug06_s1.json",
+      "version": 2,
+      "pdfFileName": "steno_2025_aug06_s1.pdf",
+      "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/steno_2025_aug06_s1.pdf"
+    },
+    {
+      "id": "chsl_2025_nov12_s2",
+      "examType": "CHSL",
+      "year": 2025,
+      "dateString": "12 Nov 2025",
+      "shiftNumber": 2,
+      "questionCount": 25,
+      "jsonFileName": "chsl_2025_nov12_s2.json",
+      "version": 1
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "vocab": [],
   "practice": [],
   "shifts": [
@@ -15,17 +15,15 @@
       "pdfFileName": "steno_2025_aug06_s1.pdf",
       "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/steno_2025_aug06_s1.pdf"
     },
-    {
-      "id": "chsl_2025_nov12_s2",
-      "examType": "CHSL",
-      "year": 2025,
-      "dateString": "12 Nov 2025",
-      "shiftNumber": 2,
-      "questionCount": 25,
-      "jsonFileName": "chsl_2025_nov12_s2.json",
-      "version": 2,
-      "pdfFileName": "chsl_lock_pdf.pdf",
-      "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/chsl_lock_pdf.pdf"
-    }
+   {
+  "id": "chsl_2025_nov12_s2",
+  "examType": "CHSL",
+  "year": 2025,
+  "dateString": "12 Nov 2025",
+  "shiftNumber": 2,
+  "questionCount": 25,
+  "jsonFileName": "chsl_2025_nov12_s2.json",
+  "version": 3
+}
   ]
 }

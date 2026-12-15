@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "vocab": [],
   "practice": [],
   "shifts": [
@@ -23,7 +23,9 @@
   "shiftNumber": 2,
   "questionCount": 25,
   "jsonFileName": "chsl_2025_nov12_s2.json",
-  "version": 3
+  "version": 3,
+  "pdfFileName": "chsl_2025_nov12_s2.pdf",
+  "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/chsl_2025_nov12_s2.pdf"
 }
   ]
 }

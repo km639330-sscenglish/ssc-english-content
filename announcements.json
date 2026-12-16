@@ -1,13 +1,6 @@
 {
   "version": 1,
   "messages": [
-    {
-      "id": "test_001",
-      "date": "2026-12-16",
-      "title": "Welcome!",
-      "body": "nms Ye ek test message hai.",
-      "type": "info",
-      "link": ""
-    }
+   
   ]
 }

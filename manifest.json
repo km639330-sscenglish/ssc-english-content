@@ -1,6 +1,17 @@
 {
-  "version": 4,
+  "version": 5,
   "vocab": [],
   "practice": [],
-  "shifts": []
+  "shifts": [
+    {
+      "id": "cgl_2026_sep30_s2",
+      "examType": "CGL",
+      "year": 2026,
+      "dateString": "30 Sep 2026",
+      "shiftNumber": 2,
+      "questionCount": 25,
+      "jsonFileName": "cgl_2026_sep30_s2.json",
+      "version": 1
+    }
+  ]
 }

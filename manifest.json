@@ -1,41 +1,8 @@
 {
-  "version": 22,
+  "version": 23,
   "vocab": [],
   "practice": [],
   "shifts": [
-    {
-      "id": "phase_2099_jan01_s1_matric",
-      "examType": "PHASE",
-      "year": 2099,
-      "dateString": "01 Jan 2099",
-      "shiftNumber": 1,
-      "questionCount": 3,
-      "jsonFileName": "phase_2099_jan01_s1_matric.json",
-      "version": 1,
-      "level": "Matric"
-    },
-    {
-      "id": "phase_2099_jan01_s1_inter",
-      "examType": "PHASE",
-      "year": 2099,
-      "dateString": "01 Jan 2099",
-      "shiftNumber": 1,
-      "questionCount": 3,
-      "jsonFileName": "phase_2099_jan01_s1_inter.json",
-      "version": 1,
-      "level": "10+2"
-    },
-    {
-      "id": "phase_2099_jan01_s1_grad",
-      "examType": "PHASE",
-      "year": 2099,
-      "dateString": "01 Jan 2099",
-      "shiftNumber": 1,
-      "questionCount": 3,
-      "jsonFileName": "phase_2099_jan01_s1_grad.json",
-      "version": 1,
-      "level": "Graduation"
-    },
     {
       "id": "steno_2025_aug06_s1",
       "examType": "STENO",

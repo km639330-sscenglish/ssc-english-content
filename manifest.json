@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "vocab": [],
   "practice": [],
   "shifts": [
@@ -479,7 +479,7 @@
       "shiftNumber": 1,
       "questionCount": 8,
       "jsonFileName": "cgl_2028_jan01_s1.json",
-      "version": 1
+      "version": 2
     }
   ]
 }

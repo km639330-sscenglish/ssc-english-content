@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "no": 1,
+      "text": "Select the part of the sentence that has an error. (1) The train (2) have left the station (3) before I reached (4) there.",
+      "optionA": "(1)",
+      "optionB": "(3)",
+      "optionC": "(2)",
+      "optionD": "(4)",
+      "correct": "C",
+      "category": "Spotting Errors",
+      "explanation": "TEST: options shuffled (1)(3)(2)(4). Error is part (2): 'have' -> 'has'. Correct = option C."
+    },
+    {
+      "no": 2,
+      "text": "Find the segment with an error. (1) Neither of the boys (2) were ready (3) for the exam (4) that was announced.",
+      "optionA": "1",
+      "optionB": "2",
+      "optionC": "3",
+      "optionD": "4",
+      "correct": "B",
+      "category": "Spotting Errors",
+      "explanation": "TEST: bare 1,2,3,4. Error is part (2): 'were' -> 'was'."
+    },
+    {
+      "no": 3,
+      "text": "Find the segment with an error. (1) She do not (2) like to eat (3) spicy food (4) at night.",
+      "optionA": "(1)",
+      "optionB": "(2)",
+      "optionC": "(3)",
+      "optionD": "(4)",
+      "correct": "A",
+      "category": "Spotting Errors",
+      "explanation": "TEST: (1)(2)(3)(4) in order. Error is part (1): 'do not' -> 'does not'."
+    },
+    {
+      "no": 4,
+      "text": "Find the segment with an error. (1) He suggested me (2) to take a break (3) and relax (4) for a while.",
+      "optionA": "1.",
+      "optionB": "2.",
+      "optionC": "3.",
+      "optionD": "4.",
+      "correct": "A",
+      "category": "Spotting Errors",
+      "explanation": "TEST: options 1. 2. 3. 4. Error is part (1): 'suggested me' -> 'suggested that I'."
+    },
+    {
+      "no": 5,
+      "text": "Find the part with an error. Each of the students (1) / have submitted (2) / their assignments (3) / on time (4).",
+      "optionA": "Each of the students (1)",
+      "optionB": "have submitted (2)",
+      "optionC": "their assignments (3)",
+      "optionD": "No error",
+      "correct": "B",
+      "category": "Spotting Errors",
+      "explanation": "TEST: old style, option text ends with (n). Error: 'have' -> 'has'."
+    },
+    {
+      "no": 6,
+      "text": "Which segment contains an error? (P) The manager along with his team / (Q) were invited to the ceremony / (R) held at the city hall / (S) last Friday.",
+      "optionA": "P",
+      "optionB": "Q",
+      "optionC": "R",
+      "optionD": "S",
+      "correct": "B",
+      "category": "Spotting Errors",
+      "explanation": "TEST: P Q R S options. Error is Q: 'were' -> 'was'."
+    },
+    {
+      "no": 7,
+      "text": "Which segment contains an error? (A) The committee have decided / (B) to postpone the meeting / (C) until next week / (D) due to heavy rain.",
+      "optionA": "(A)",
+      "optionB": "(B)",
+      "optionC": "(C)",
+      "optionD": "(D)",
+      "correct": "A",
+      "category": "Spotting Errors",
+      "explanation": "TEST: (A)(B)(C)(D) options. Error is A: 'have' -> 'has'. May be skipped by app (known gap)."
+    },
+    {
+      "no": 8,
+      "text": "Find the part with an error. (1) The sun rises (2) in the east (3) and sets (4) in the west.",
+      "optionA": "(1)",
+      "optionB": "(2)",
+      "optionC": "(3)",
+      "optionD": "No error",
+      "correct": "D",
+      "category": "Spotting Errors",
+      "explanation": "TEST: three numbered options plus No error. The sentence is correct."
+    }
+  ],
+  "vocab": []
+}

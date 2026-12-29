@@ -2,7 +2,7 @@
   "questions": [
     {
       "no": 1,
-      "text": "Select the part of the sentence that has an error. (1) The train (2) have left the station (3) before I reached (4) there.",
+      "text": "Select nms the part of the sentence that has an error. (1) The train (2) have left the station (3) before I reached (4) there.",
       "optionA": "(1)",
       "optionB": "(3)",
       "optionC": "(2)",
@@ -68,25 +68,25 @@
     },
     {
       "no": 7,
-      "text": "Which segment contains an error? (A) The committee have decided / (B) to postpone the meeting / (C) until next week / (D) due to heavy rain.",
-      "optionA": "(A)",
-      "optionB": "(B)",
-      "optionC": "(C)",
-      "optionD": "(D)",
-      "correct": "A",
+      "text": "Which nms segment contains an error? (A) The teacher asked / (B) the students to submitted / (C) their notebooks / (D) before Friday.",
+      "optionA": "C",
+      "optionB": "D",
+      "optionC": "B",
+      "optionD": "A",
+      "correct": "C",
       "category": "Spotting Errors",
-      "explanation": "TEST: (A)(B)(C)(D) options. Error is A: 'have' -> 'has'. May be skipped by app (known gap)."
+      "explanation": "TEST: shuffled bare letters C D B A. Error is (B): 'to submitted' -> 'to submit'. Correct = option C."
     },
     {
       "no": 8,
-      "text": "Find the part with an error. (1) The sun rises (2) in the east (3) and sets (4) in the west.",
-      "optionA": "(1)",
-      "optionB": "(2)",
-      "optionC": "(3)",
-      "optionD": "No error",
-      "correct": "D",
+      "text": "Which nms segment contains an error? (P) Rahul and his friends / (Q) is planning a trip / (R) to the mountains / (S) next month.",
+      "optionA": "P",
+      "optionB": "Q",
+      "optionC": "R",
+      "optionD": "S",
+      "correct": "B",
       "category": "Spotting Errors",
-      "explanation": "TEST: three numbered options plus No error. The sentence is correct."
+      "explanation": "TEST: bare P Q R S. Error is (Q): 'is' -> 'are'. Correct = option B."
     }
   ],
   "vocab": []

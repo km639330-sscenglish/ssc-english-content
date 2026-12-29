@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "vocab": [],
   "practice": [],
   "shifts": [
@@ -470,6 +470,16 @@
       "version": 1,
       "pdfFileName": "gd_2026_may20_s3.pdf",
       "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/gd_2026_may20_s3.pdf"
+    },
+    {
+      "id": "cgl_2028_jan01_s1",
+      "examType": "CGL",
+      "year": 2028,
+      "dateString": "01 Jan 2028",
+      "shiftNumber": 1,
+      "questionCount": 8,
+      "jsonFileName": "cgl_2028_jan01_s1.json",
+      "version": 1
     }
   ]
 }

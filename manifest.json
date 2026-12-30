@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "vocab": [],
   "practice": [],
   "shifts": [
@@ -480,6 +480,18 @@
       "questionCount": 8,
       "jsonFileName": "cgl_2028_jan01_s1.json",
       "version": 2
+    },
+        {
+      "id": "cgl_2026_oct01_s1",
+      "examType": "CGL",
+      "year": 2026,
+      "dateString": "01 Oct 2026",
+      "shiftNumber": 1,
+      "questionCount": 25,
+      "jsonFileName": "cgl_2026_oct01_s1.json",
+      "version": 1,
+      "pdfFileName": "cgl_2026_oct01_s1.pdf",
+      "pdfUrl": "https://gitlab.com/sscenglish-backup/my-pdf/-/raw/main/cgl_2026_oct01_s1.pdf"
     }
   ]
 }

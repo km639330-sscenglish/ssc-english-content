@@ -1,0 +1,543 @@
+{
+ "questions": [
+  {
+   "no": 1,
+   "text": "**Identify the correct tense used in the sentence:**\n\"Medical interventions, such as pharmacotherapy and bariatric surgery, have offered relief for some, but they are not without risks.\"",
+   "optionA": "Past Perfect",
+   "optionB": "Present perfect",
+   "optionC": "Simple Past",
+   "optionD": "Present Continuous",
+   "correct": "B",
+   "category": "Comprehension",
+   "passage": "Obesity, a complex and multifactorial health issue, has reached epidemic proportions globally. Characterized by an excessive accumulation of body fat, obesity is far more than a mere aesthetic concern—it significantly elevates the risk of numerous chronic diseases, including type 2 diabetes, cardiovascular disorders, and certain cancers. While sedentary lifestyles and high-calorie diets are commonly cited as primary causes, the reality is nuanced. Genetic predispositions, environmental factors, psychological conditions, and socio-economic status collectively influence an individual’s propensity to gain weight.\nMoreover, modern urban environments often exacerbate the issue, offering limited access to nutritious food options while promoting a culture of convenience and inactivity. Children growing up in such settings are particularly vulnerable, setting the stage for lifelong health struggles. Although public health campaigns have emphasized diet and exercise, long-term success remains elusive for many individuals. This suggests that sustainable solutions must transcend personal responsibility and address systemic barriers.\nMedical interventions, such as pharmacotherapy and bariatric surgery, have offered relief for some, but they are not without risks and are often financially inaccessible. Ultimately, combating obesity requires a multifaceted strategy that integrates education, urban planning, policy reform, and community-based initiatives. Without a comprehensive and empathetic approach, the human and economic costs of the obesity epidemic will continue to escalate, undermining global health systems and shortening life expectancy for millions.",
+   "passageId": "cl1",
+   "explanation": "• **Present perfect**: have + past participle is used here."
+  },
+  {
+   "no": 2,
+   "text": "**Which voice is used in the sentence:**\n\"Children growing up in such settings are particularly vulnerable.\"",
+   "optionA": "Active Voice",
+   "optionB": "Passive Voice",
+   "optionC": "Causative Voice",
+   "optionD": "Interrogative Voice",
+   "correct": "A",
+   "category": "Comprehension",
+   "passageId": "cl1",
+   "explanation": "• **Active Voice**: The verb 'are' links the subject to a state."
+  },
+  {
+   "no": 3,
+   "text": "What is the closest meaning of **\"propensity\"** as used in the passage?",
+   "optionA": "Hesitation",
+   "optionB": "Tendency",
+   "optionC": "Resistance",
+   "optionD": "Disinterest",
+   "correct": "B",
+   "category": "Comprehension",
+   "passageId": "cl1",
+   "explanation": "• **Tendency**: the natural inclination or urge to behave in a particular way."
+  },
+  {
+   "no": 4,
+   "text": "Choose the synonym of **\"exacerbate\"** from the options below.",
+   "optionA": "Worsen",
+   "optionB": "Alleviate",
+   "optionC": "Initiate",
+   "optionD": "Neutralize",
+   "correct": "A",
+   "category": "Comprehension",
+   "passageId": "cl1",
+   "explanation": "• **Worsen**: to make a bad situation or problem worse."
+  },
+  {
+   "no": 5,
+   "text": "According to the passage, why are children particularly vulnerable to obesity?",
+   "optionA": "Because children naturally prefer high-calorie foods.",
+   "optionB": "Because urban environments often promote unhealthy habits early in life.",
+   "optionC": "Because genetic factors are stronger in childhood than adulthood.",
+   "optionD": "Because schools are solely responsible for promoting nutrition.",
+   "correct": "B",
+   "category": "Comprehension",
+   "passageId": "cl1",
+   "explanation": "• **Because urban environments often promote unhealthy habits early in life**: The text points to limited nutritious food and a culture of inactivity."
+  },
+  {
+   "no": 6,
+   "text": "Complete the collocation by choosing a suitable word to fill in the blank.\nDespite the groundbreaking nature of their discovery, the research team decided ________ all the experimental data had been thoroughly verified and peer-reviewed.",
+   "optionA": "break even",
+   "optionB": "to keep it under wraps",
+   "optionC": "above my hand",
+   "optionD": "slipped my mind",
+   "correct": "B",
+   "category": "Sentence Improvement",
+   "explanation": "• Why wrong: The sentence needs a time clause or conjunction to be complete.\n• Rule: 'Keep under wraps' means to keep something secret.\n• Correct sentence: The research team decided **to keep it under wraps until** all the experimental data had been thoroughly verified and peer-reviewed."
+  },
+  {
+   "no": 7,
+   "text": "Rearrange the parts of the sentence in the correct order.\nIn a landmark moment for space exploration,\nP. offering unprecedented insights into planetary formation and the conditions necessary for life,\nQ. raising the possibility of habitable worlds beyond our solar system,\nR. the James Webb Space Telescope detected the presence of complex organic molecules in the atmosphere of an exoplanet,\nS. while astronomers cautioned that further studies were required to confirm the findings",
+   "optionA": "QSRP",
+   "optionB": "QPRS",
+   "optionC": "RPQS",
+   "optionD": "SRPQ",
+   "correct": "C",
+   "category": "Para Jumbles",
+   "explanation": "• Opening sentence: R introduces the subject and the main verb: the telescope detected the molecules.\n• Link: P follows R to tell us what the detection offered, and Q adds further possibilities.\n• Correct order: R – P – Q – S."
+  },
+  {
+   "no": 8,
+   "text": "Fill in the blank with an appropriate phrasal verb.\nDespite repeated warnings, he ______ risky investments and lost everything.",
+   "optionA": "plowed into",
+   "optionB": "plowed over",
+   "optionC": "plowed away",
+   "optionD": "plowed through",
+   "correct": "A",
+   "category": "Idioms & Phrases",
+   "explanation": "• **plowed into**: निवेश करना"
+  },
+  {
+   "no": 9,
+   "text": "Rearrange the parts of the sentence in the correct order.\nThe escalating climate crisis\nP. with rising sea levels and extreme weather patterns\nQ. has intensified global efforts towards mitigation,\nR. urging industries to adopt sustainable practices\nS. while reinforcing commitments to international climate accords",
+   "optionA": "QPRS",
+   "optionB": "SRPQ",
+   "optionC": "SPRQ",
+   "optionD": "RSPQ",
+   "correct": "A",
+   "category": "Para Jumbles",
+   "explanation": "• Opening sentence: Q gives the subject its main verb: has intensified global efforts.\n• Link: P adds the issues like rising sea levels, followed by R and S.\n• Correct order: Q – P – R – S."
+  },
+  {
+   "no": 10,
+   "text": "Choose the correct idiom for the word highlighted in bold.\nThe parents are **in high spirits** as their son has got a decent job.",
+   "optionA": "Very happy",
+   "optionB": "Feeling dizzy",
+   "optionC": "Extremely angry",
+   "optionD": "In a confused state",
+   "correct": "A",
+   "category": "Idioms & Phrases",
+   "explanation": "• **in high spirits**: बहुत खुश"
+  },
+  {
+   "no": 11,
+   "text": "Identify the error in the sentence.\nThe committee decided its decision.",
+   "optionA": "committee",
+   "optionB": "decided",
+   "optionC": "its",
+   "optionD": "decision",
+   "correct": "B",
+   "category": "Spotting Errors",
+   "explanation": "• Why wrong: 'decided its decision' repeats the same idea twice.\n• Rule: Use 'made' with 'decision', not 'decided'.\n• Correct sentence: The committee **made** its decision."
+  },
+  {
+   "no": 12,
+   "text": "Which of the following options is NOT one of the meanings of the homonym '**panel**'?",
+   "optionA": "A group of people chosen to give advice or judgement",
+   "optionB": "A flat, usually rectangular piece forming part of a surface or structure",
+   "optionC": "A touchscreen interface or display area",
+   "optionD": "A legal fee charged per hearing",
+   "correct": "D",
+   "category": "Homonyms",
+   "explanation": "• **panel**: समिति या बोर्ड\n• **A legal fee charged per hearing**: सुनवाई के लिए लिया जाने वाला कानूनी शुल्क"
+  },
+  {
+   "no": 13,
+   "text": "Choose the correct idiom for the word highlighted in bold.\n\"I don’t believe Tara really hurt herself when she fell. I think she’s crying **crocodile tears** just to get attention.\"",
+   "optionA": "Genuine sadness and emotional pain",
+   "optionB": "Tears caused by a physical injury",
+   "optionC": "Insincere or fake tears meant to fool others",
+   "optionD": "A loud and dramatic cry of joy",
+   "correct": "C",
+   "category": "Idioms & Phrases",
+   "explanation": "• **crocodile tears**: झूठे आंसू"
+  },
+  {
+   "no": 14,
+   "text": "Select the most appropriate synonym of the given word: **MALEDICTION**",
+   "optionA": "Prayer",
+   "optionB": "Hope",
+   "optionC": "Blessing",
+   "optionD": "Curse",
+   "correct": "D",
+   "category": "Synonyms",
+   "explanation": "• **MALEDICTION**: अभिशाप\n• **Curse**: अभिशाप"
+  },
+  {
+   "no": 15,
+   "text": "Select the most appropriate antonym of the given word. **Prudent**",
+   "optionA": "Reckless",
+   "optionB": "Wise",
+   "optionC": "Thoughtful",
+   "optionD": "Careful",
+   "correct": "A",
+   "category": "Antonyms",
+   "explanation": "• **Prudent**: समझदार\n• **Reckless**: लापरवाह"
+  },
+  {
+   "no": 16,
+   "text": "Select the most appropriate synonym of the given word: **ABSTRUSE**",
+   "optionA": "Evident",
+   "optionB": "Spartan",
+   "optionC": "Obscure",
+   "optionD": "Common",
+   "correct": "C",
+   "category": "Synonyms",
+   "explanation": "• **ABSTRUSE**: कठिन\n• **Obscure**: कठिन या अस्पष्ट"
+  },
+  {
+   "no": 17,
+   "text": "Which is the **correct spelling** of a word meaning '**prevent from happening**'?",
+   "optionA": "Avert",
+   "optionB": "Avart",
+   "optionC": "Avirrt",
+   "optionD": "Avurt",
+   "correct": "A",
+   "category": "Spelling",
+   "explanation": "• A-V-E-R-T"
+  },
+  {
+   "no": 18,
+   "text": "Identify the **misspelt** word.",
+   "optionA": "Belligerent",
+   "optionB": "Beligerent",
+   "optionC": "Ineffable",
+   "optionD": "Inscrutable",
+   "correct": "B",
+   "category": "Spelling",
+   "explanation": "• Beligerent"
+  },
+  {
+   "no": 19,
+   "text": "Choose the correct **one-word substitution** for: ‘**The act of stealing from shops**’.",
+   "optionA": "Robbery",
+   "optionB": "Looting",
+   "optionC": "Burglary",
+   "optionD": "Shoplifting",
+   "correct": "D",
+   "category": "One Word Substitution",
+   "explanation": "• **Shoplifting**: the illegal practice of stealing goods from a shop while posing as a customer."
+  },
+  {
+   "no": 20,
+   "text": "**Change the following from active to passive:**\nThey have denied the allegations.",
+   "optionA": "The allegations are denied.",
+   "optionB": "The allegations were denied.",
+   "optionC": "The allegations have been denied.",
+   "optionD": "The allegations had been denied.",
+   "correct": "C",
+   "category": "Active & Passive Voice",
+   "explanation": "• Why wrong: Option 1 uses present tense while the original sentence is in the present perfect.\n• Correction: Keep the tense by using **have been denied** for the plural subject."
+  },
+  {
+   "no": 21,
+   "text": "Choose the most suitable option to replace the highlighted part of the sentence:\nMy brother **is good in cricket.**",
+   "optionA": "good to cricket",
+   "optionB": "best in cricket",
+   "optionC": "is good at cricket",
+   "optionD": "well in cricket",
+   "correct": "C",
+   "category": "Sentence Improvement",
+   "explanation": "• Why wrong: 'good in' is incorrect usage for skills.\n• Rule: Use the preposition 'at' after 'good' when talking about skills or games.\n• Correct sentence: My brother **is good at cricket.**"
+  },
+  {
+   "no": 22,
+   "text": "Choose the most suitable option to replace the highlighted part of the sentence:\nThey have been working on this project **since four months.**",
+   "optionA": "from four months",
+   "optionB": "for past four months",
+   "optionC": "since last four months",
+   "optionD": "for four months",
+   "correct": "D",
+   "category": "Sentence Improvement",
+   "explanation": "• Why wrong: 'since' is used for a starting point, not for a period of time.\n• Rule: Use 'for' with a duration of time.\n• Correct sentence: They have been working on this project **for four months.**"
+  },
+  {
+   "no": 23,
+   "text": "**Rearrange the following sentences to form a meaningful passage:**\n1. Ancient Greek democracy laid the foundation for civic participation.\n2. Citizens debated laws in public assemblies.\n3. This model influenced later republics worldwide.\n4. However, rights were limited to free adult males.",
+   "optionA": "1-4-2-3",
+   "optionB": "2-1-3-4",
+   "optionC": "1-2-4-3",
+   "optionD": "4-1-2-3",
+   "correct": "C",
+   "category": "Para Jumbles",
+   "explanation": "• Opening sentence: 1 introduces ancient Greek democracy.\n• Link: 2 gives an example of how citizens debated laws, followed by 4 and 3.\n• Correct order: 1 – 4 – 2 – 3."
+  },
+  {
+   "no": 24,
+   "text": "**Rearrange the following sentences to form a coherent paragraph:**\n1. This process ensures that the food we eat is safe and does not contain harmful bacteria or other contaminants.\n2. Food processing is a series of methods used to transform raw ingredients into consumable products.\n3. These methods can range from simple actions like cutting and grinding to more complex procedures such as pasteurization and fermentation.\n4. Furthermore, it also helps to preserve food, extend its shelf life, and enhance its nutritional value.",
+   "optionA": "2, 3, 1, 4",
+   "optionB": "1, 2, 3, 4",
+   "optionC": "3, 1, 4, 2",
+   "optionD": "4, 2, 1, 3",
+   "correct": "A",
+   "category": "Para Jumbles",
+   "explanation": "• Opening sentence: 2 defines food processing.\n• Link: 3 gives examples of the methods, 1 talks about safety, and 4 adds more benefits.\n• Correct order: 2 – 3 – 1 – 4."
+  },
+  {
+   "no": 25,
+   "text": "**Choose the most appropriate antonym of the underlined word.**\nThe new law had a **~~pernicious~~** effect on the local economy.",
+   "optionA": "Beneficial",
+   "optionB": "Harmful",
+   "optionC": "Damaging",
+   "optionD": "Deleterious",
+   "correct": "A",
+   "category": "Antonyms",
+   "explanation": "• **pernicious**: हानिकारक\n• **Beneficial**: लाभदायक"
+  }
+ ],
+ "vocab": [
+  {
+   "type": "Synonyms",
+   "qtype": "Synonym",
+   "word": "propensity",
+   "meaning_hi": "प्रवृत्ति",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Hesitation",
+     "meaning_hi": "संकोच"
+    },
+    {
+     "text": "Tendency",
+     "meaning_hi": "प्रवृत्ति"
+    },
+    {
+     "text": "Resistance",
+     "meaning_hi": "विरोध"
+    },
+    {
+     "text": "Disinterest",
+     "meaning_hi": "उदासीनता"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "type": "Synonyms",
+   "qtype": "Synonym",
+   "word": "exacerbate",
+   "meaning_hi": "बिगाड़ना",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Worsen",
+     "meaning_hi": "बदतर करना"
+    },
+    {
+     "text": "Alleviate",
+     "meaning_hi": "कम करना"
+    },
+    {
+     "text": "Initiate",
+     "meaning_hi": "शुरू करना"
+    },
+    {
+     "text": "Neutralize",
+     "meaning_hi": "प्रभावहीन करना"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "type": "Idioms",
+   "word": "in high spirits",
+   "meaning_hi": "बहुत खुश",
+   "meaning_en": "Very happy",
+   "options": [
+    {
+     "text": "Very happy",
+     "meaning_hi": "बहुत खुश"
+    },
+    {
+     "text": "Feeling dizzy",
+     "meaning_hi": "चक्कर आना"
+    },
+    {
+     "text": "Extremely angry",
+     "meaning_hi": "अत्यधिक क्रोधित"
+    },
+    {
+     "text": "In a confused state",
+     "meaning_hi": "भ्रमित स्थिति में"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "type": "Idioms",
+   "word": "crocodile tears",
+   "meaning_hi": "झूठे आंसू",
+   "meaning_en": "Insincere or fake tears meant to fool others",
+   "options": [
+    {
+     "text": "Genuine sadness and emotional pain",
+     "meaning_hi": "सच्चा दुख"
+    },
+    {
+     "text": "Tears caused by a physical injury",
+     "meaning_hi": "चोट के कारण आंसू"
+    },
+    {
+     "text": "Insincere or fake tears meant to fool others",
+     "meaning_hi": "झूठे आंसू"
+    },
+    {
+     "text": "A loud and dramatic cry of joy",
+     "meaning_hi": "खुशी का रोना"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "type": "Synonyms",
+   "qtype": "Synonym",
+   "word": "MALEDICTION",
+   "meaning_hi": "अभिशाप",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Prayer",
+     "meaning_hi": "प्रार्थना"
+    },
+    {
+     "text": "Hope",
+     "meaning_hi": "आशा"
+    },
+    {
+     "text": "Blessing",
+     "meaning_hi": "आशीर्वाद"
+    },
+    {
+     "text": "Curse",
+     "meaning_hi": "अभिशाप"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "type": "Synonyms",
+   "qtype": "Antonym",
+   "word": "Prudent",
+   "meaning_hi": "समझदार",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Reckless",
+     "meaning_hi": "लापरवाह"
+    },
+    {
+     "text": "Wise",
+     "meaning_hi": "समझदार"
+    },
+    {
+     "text": "Thoughtful",
+     "meaning_hi": "विचारशील"
+    },
+    {
+     "text": "Careful",
+     "meaning_hi": "सावधान"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "type": "Synonyms",
+   "qtype": "Synonym",
+   "word": "ABSTRUSE",
+   "meaning_hi": "कठिन",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Evident",
+     "meaning_hi": "स्पष्ट"
+    },
+    {
+     "text": "Spartan",
+     "meaning_hi": "सादा"
+    },
+    {
+     "text": "Obscure",
+     "meaning_hi": "कठिन या अस्पष्ट"
+    },
+    {
+     "text": "Common",
+     "meaning_hi": "सामान्य"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "type": "OWS",
+   "word": "Shoplifting",
+   "meaning_hi": "दुकान से चोरी",
+   "meaning_en": "‘The act of stealing from shops’.",
+   "options": [
+    {
+     "text": "Robbery",
+     "meaning_hi": "डकैती"
+    },
+    {
+     "text": "Looting",
+     "meaning_hi": "लूटपाट"
+    },
+    {
+     "text": "Burglary",
+     "meaning_hi": "सेंधमारी"
+    },
+    {
+     "text": "Shoplifting",
+     "meaning_hi": "दुकान से चोरी"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "type": "Synonyms",
+   "qtype": "Antonym",
+   "word": "pernicious",
+   "meaning_hi": "हानिकारक",
+   "meaning_en": "",
+   "options": [
+    {
+     "text": "Beneficial",
+     "meaning_hi": "लाभदायक"
+    },
+    {
+     "text": "Harmful",
+     "meaning_hi": "हानिकारक"
+    },
+    {
+     "text": "Damaging",
+     "meaning_hi": "नुकसानदेह"
+    },
+    {
+     "text": "Deleterious",
+     "meaning_hi": "हानिकर"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "type": "Idioms",
+   "word": "plowed into",
+   "meaning_hi": "बड़ी रकम निवेश करना / झोंक देना",
+   "meaning_en": "To invest a large amount of money heavily into something",
+   "options": [
+    {
+     "text": "plowed into",
+     "meaning_hi": "बड़ी रकम निवेश करना / किसी चीज़ से टकराना"
+    },
+    {
+     "text": "plowed over",
+     "meaning_hi": "रौंद देना / कुचल देना"
+    },
+    {
+     "text": "plowed away",
+     "meaning_hi": "लगातार मेहनत से काम करते रहना"
+    },
+    {
+     "text": "plowed through",
+     "meaning_hi": "कठिनाई से पूरा करना / तेज़ी से पढ़ना या खाना"
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}
